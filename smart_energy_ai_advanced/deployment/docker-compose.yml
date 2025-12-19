@@ -1,0 +1,15 @@
+
+version: '3.9'
+services:
+  smart-energy:
+    build: .
+    container_name: smart-energy-ai
+    ports:
+      - "8501:8501"
+      - "8000:8000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - DATA_PATH=data/energy_weather_price.csv
+      - MODEL_PATH=models/saved_model/model.keras
+    volumes:
+      - ./:/app

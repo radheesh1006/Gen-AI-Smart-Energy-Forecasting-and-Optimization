@@ -1,0 +1,13 @@
+
+seasonality:
+  annual_amplitude: 120
+  weekly_amplitude: 60
+weather:
+  base_temp_c: 30
+  temp_noise: 3
+  humidity_base: 0.65
+  solar_irradiance_base: 600
+price:
+  base_tariff: 6.0
+  peak_multiplier: 1.5
+  offpeak_multiplier: 0.7
